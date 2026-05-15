@@ -1,0 +1,74 @@
+@startuml packages
+set namespaceSeparator none
+package "pythonProject" as pythonProject {
+}
+package "pythonProject.Controllers" as pythonProject.Controllers {
+}
+package "pythonProject.Controllers.analytics_controller" as pythonProject.Controllers.analytics_controller {
+}
+package "pythonProject.Controllers.main_controller" as pythonProject.Controllers.main_controller {
+}
+package "pythonProject.Controllers.portfolio_controller" as pythonProject.Controllers.portfolio_controller {
+}
+package "pythonProject.Controllers.report_controller" as pythonProject.Controllers.report_controller {
+}
+package "pythonProject.DB" as pythonProject.DB {
+}
+package "pythonProject.DB.database" as pythonProject.DB.database {
+}
+package "pythonProject.DB.db_models" as pythonProject.DB.db_models {
+}
+package "pythonProject.DB.db_repository" as pythonProject.DB.db_repository {
+}
+package "pythonProject.DB.portfolio_controller_db" as pythonProject.DB.portfolio_controller_db {
+}
+package "pythonProject.DB.portfolio_storage_db" as pythonProject.DB.portfolio_storage_db {
+}
+package "pythonProject.DB.report_controller_db" as pythonProject.DB.report_controller_db {
+}
+package "pythonProject.Model" as pythonProject.Model {
+}
+package "pythonProject.Model.asset" as pythonProject.Model.asset {
+}
+package "pythonProject.Model.data_processor" as pythonProject.Model.data_processor {
+}
+package "pythonProject.Model.decision_support_system" as pythonProject.Model.decision_support_system {
+}
+package "pythonProject.Model.forecast_model_tuned" as pythonProject.Model.forecast_model_tuned {
+}
+package "pythonProject.Model.portfolio" as pythonProject.Model.portfolio {
+}
+package "pythonProject.Model.portfolio_optimizer" as pythonProject.Model.portfolio_optimizer {
+}
+package "pythonProject.Model.portfolio_storage" as pythonProject.Model.portfolio_storage {
+}
+package "pythonProject.Model.risk_analyzer" as pythonProject.Model.risk_analyzer {
+}
+package "pythonProject.Views" as pythonProject.Views {
+}
+package "pythonProject.Views.analytics_view" as pythonProject.Views.analytics_view {
+}
+package "pythonProject.Views.create_portfolio_view" as pythonProject.Views.create_portfolio_view {
+}
+package "pythonProject.Views.dashboard_view" as pythonProject.Views.dashboard_view {
+}
+package "pythonProject.Views.loading_overlay" as pythonProject.Views.loading_overlay {
+}
+package "pythonProject.Views.main_view" as pythonProject.Views.main_view {
+}
+package "pythonProject.Views.method_selection_dialog" as pythonProject.Views.method_selection_dialog {
+}
+package "pythonProject.Views.model_metrics_view" as pythonProject.Views.model_metrics_view {
+}
+package "pythonProject.Views.optimization_view" as pythonProject.Views.optimization_view {
+}
+package "pythonProject.Views.report_view" as pythonProject.Views.report_view {
+}
+package "pythonProject.main" as pythonProject.main {
+}
+package "pythonProject.portfolios" as pythonProject.portfolios {
+}
+pythonProject.main --> pythonProject.Controllers.portfolio_controller
+pythonProject.main --> pythonProject.Model.decision_support_system
+pythonProject.main --> pythonProject.Views.main_view
+@enduml
